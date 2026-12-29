@@ -8,6 +8,9 @@ One or two young gators run and jump through jungle screens to find a lost frien
 
 **Play it:** https://gator-canopy-run.vercel.app
 
+
+![gator-canopy-run Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Faithful physics port** — the exact `play()` loop from
